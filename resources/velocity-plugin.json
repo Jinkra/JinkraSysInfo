@@ -1,0 +1,1 @@
+{"id":"jinkra-sysinfo","name":"JinkraSysInfo","version":"1.2.2","description":"TAB placeholder: whole-server RAM, New Year countdown","authors":["Jinkra"],"dependencies":[{"id":"tab","optional":false}],"main":"cn.slatt.sysinfo.SysInfoPlugin"}
